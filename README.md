@@ -3,7 +3,6 @@
 <ul>
   <li>Class: CS676 Algorithms for Data Science</li>
   <li>Student: Joshua Gottlieb</li>
-  <li>ID: U01999343</li>
   <li>Project 01: URL Credibility Scorer for Chatbots</li>
 </ul>
 
